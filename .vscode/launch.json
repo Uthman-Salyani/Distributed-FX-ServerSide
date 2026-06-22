@@ -1,0 +1,13 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "GuiLauncher",
+            "request": "launch",
+            "mainClass": "GuiLauncher",
+            "projectName": "VideoLibrarySystem_e41f5752",
+            "vmArgs": "--module-path lib --add-modules javafx.controls,javafx.fxml"
+        }
+    ]
+}
